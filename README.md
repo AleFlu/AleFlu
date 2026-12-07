@@ -6,6 +6,8 @@ I'm doing my **MSc in Computer Science** at the **University of Cagliari**, in t
 - 450-hour full-stack internship at Maxtrino (React, C#, VB.NET, SQL)
 - Currently working on multi-agent reinforcement learning and retrieval-augmented generation
 
+**ML / NLP and data engineering, open to internships and junior roles.**
+
 ## Projects
 
 ### Apps
@@ -25,9 +27,9 @@ I'm doing my **MSc in Computer Science** at the **University of Cagliari**, in t
 
 <table>
   <tr>
-    <td width="40%"><a href="https://github.com/AleFlu/Big_Data"><img src="assets/iot-pipeline.gif" width="100%" alt="Grafana dashboard with live sensor metrics and fire detection"></a></td>
+    <td width="40%"><a href="https://github.com/AleFlu/iot-streaming-pipeline"><img src="assets/iot-pipeline.gif" width="100%" alt="Grafana dashboard with live sensor metrics and fire detection"></a></td>
     <td width="60%">
-      <h3><a href="https://github.com/AleFlu/Big_Data">IoT Streaming Pipeline</a></h3>
+      <h3><a href="https://github.com/AleFlu/iot-streaming-pipeline">IoT Streaming Pipeline</a></h3>
       <p>Real-time fire and anomaly detection on 4 sensor nodes, on a Lambda architecture with a streaming layer and a batch layer. Fully containerised.</p>
       <p><code>Kafka</code> <code>Spark Structured Streaming</code> <code>MongoDB</code> <code>Elasticsearch</code> <code>Grafana</code> <code>Docker</code></p>
     </td>
@@ -55,6 +57,19 @@ I'm doing my **MSc in Computer Science** at the **University of Cagliari**, in t
   </tr>
 </table>
 
+### Mobile
+
+<table>
+  <tr>
+    <td width="40%"><a href="https://github.com/AleFlu/EcoDrop"><img src="https://raw.githubusercontent.com/AleFlu/EcoDrop/HEAD/app/src/main/res/drawable/logo.png" width="100%" alt="EcoDrop logo"></a></td>
+    <td width="60%">
+      <h3><a href="https://github.com/AleFlu/EcoDrop">EcoDrop</a></h3>
+      <p>Bachelor's project (2024), written by hand in Java before AI coding tools. An Android prototype for recycling: where each item goes, a colour-coded collection calendar, bulky-waste pickup booking, reports and a personal area, with validation on every form.</p>
+      <p><code>Java</code> <code>Android SDK</code> <code>RecyclerView</code> <code>Material Components</code></p>
+    </td>
+  </tr>
+</table>
+
 ### Collaborations
 
 <table>
@@ -72,7 +87,6 @@ I'm doing my **MSc in Computer Science** at the **University of Cagliari**, in t
 ### Others
 - [FlexGrid](https://github.com/Bacchiu/flexGrid-cei-hackathon) 🥈: 2nd place at the hackathon, with [Federico (@Bacchiu)](https://github.com/Bacchiu). A virtual power plant aggregator that adjusts a company's PV, EV chargers and HVAC in response to grid signals, orchestrated from edge to cloud (FastAPI, MQTT, InfluxDB, Grafana, Kubernetes/Helm, OpenSlice).
 - [SmartFarm](https://github.com/ChiccoSechi/SmartFarm): real-time IoT pipeline for a smart farm, with anomaly alerts computed inside the database (MQTT, Telegraf, InfluxDB, MongoDB, Grafana, Docker).
-- [EcoDrop](https://github.com/AleFlu/EcoDrop): Android app for recycling: scan a product's barcode to find out which bin it goes in, check the collection calendar, book a bulky-waste pickup and send reports (Java, Android).
 
 ## Tech
 
