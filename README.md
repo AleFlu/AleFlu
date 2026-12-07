@@ -55,6 +55,20 @@ I'm doing my **MSc in Computer Science** at the **University of Cagliari**, in t
   </tr>
 </table>
 
+### Collaborations
+
+<table>
+  <tr>
+    <td width="40%"><a href="https://thisisnotred.pages.dev/"><img src="https://raw.githubusercontent.com/ChiccoSechi/ChiccoSechi/main/assets/thisisnotred.png" width="100%" alt="This is not red! home page"></a></td>
+    <td width="60%">
+      <h3><a href="https://github.com/Bacchiu/ThisIsNotRed">This is not red!</a></h3>
+      <p>Project by <a href="https://github.com/Bacchiu">Federico (@Bacchiu)</a>, which I contributed to. A colour vision test you take at home that estimates the type and strength of colour blindness, plus a simulator that shows others how you see colours. 6 languages, works offline, no third-party resources.</p>
+      <p><a href="https://thisisnotred.pages.dev/">Live site</a></p>
+      <p><code>JavaScript</code> <code>HTML/CSS</code> <code>Python</code> <code>Accessibility</code></p>
+    </td>
+  </tr>
+</table>
+
 ### Others
 - [FlexGrid](https://github.com/Bacchiu/flexGrid-cei-hackathon) 🥈: 2nd place at the hackathon, with [Federico (@Bacchiu)](https://github.com/Bacchiu). A virtual power plant aggregator that adjusts a company's PV, EV chargers and HVAC in response to grid signals, orchestrated from edge to cloud (FastAPI, MQTT, InfluxDB, Grafana, Kubernetes/Helm, OpenSlice).
 - [SmartFarm](https://github.com/ChiccoSechi/SmartFarm): real-time IoT pipeline for a smart farm, with anomaly alerts computed inside the database (MQTT, Telegraf, InfluxDB, MongoDB, Grafana, Docker).
